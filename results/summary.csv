@@ -1,0 +1,5 @@
+method,rmse_imputed_values,mean_bias_imputed,median_abs_lfc_error,de_auc_proteins_with_missing,on_off_de_proteins,on_off_median_abs_lfc_est,on_off_median_abs_lfc_true
+MinProb (left-shifted),1.55,-0.75,0.27,0.924,4,0.45,1.54
+half-minimum,2.91,-2.62,0.62,0.867,4,1.42,1.54
+protein mean,0.61,0.33,0.08,0.941,4,0.0,1.54
+kNN,0.63,0.33,0.08,0.967,4,0.23,1.54
